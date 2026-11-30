@@ -1,649 +1,452 @@
-
-
 <!DOCTYPE html>
-
 <html lang="es">
-
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>KJ Petals | Detalles que florecen</title>
 
-<meta name="description" content="En KJ Petals creamos arreglos florales y detalles personalizados para sorprender a las personas que más quieres. Cotiza por WhatsApp.">
+<meta name="description" content="Descubre arreglos florales, ramos de flores, regalos para el Día de la Madre y graduación en KJ Petals.">
 
 <style>
-
 * {
-
-    box-sizing: border-box;
-
     margin: 0;
-
     padding: 0;
-
+    box-sizing: border-box;
 }
 
 body {
-
     font-family: Arial, Helvetica, sans-serif;
-
     background: #fffafc;
-
-    color: #333;
-
+    color: #44353b;
 }
 
+/* ENCABEZADO */
+
 header {
-
-    background: linear-gradient(135deg, #f8dce8, #fff5f8);
-
     text-align: center;
-
-    padding: 55px 20px 45px;
-
+    padding: 70px 20px 55px;
+    background: linear-gradient(135deg, #f7dce7, #fff8fb);
 }
 
 .logo {
-
-    font-size: 42px;
-
+    font-size: 48px;
+    color: #bd6989;
     font-weight: bold;
-
-    color: #c96f91;
-
     letter-spacing: 2px;
-
 }
 
 .subtitle {
-
-    margin-top: 10px;
-
-    font-size: 18px;
-
-    color: #6d5a61;
-
+    color: #87616f;
+    font-size: 19px;
+    margin-top: 12px;
+    letter-spacing: 1px;
 }
 
 .hero-text {
-
-    max-width: 700px;
-
-    margin: 25px auto 0;
-
-    font-size: 16px;
-
-    line-height: 1.7;
-
+    max-width: 650px;
+    margin: 25px auto;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #69545e;
 }
 
 .btn {
-
     display: inline-block;
-
-    margin-top: 20px;
-
-    padding: 14px 25px;
-
-    border-radius: 30px;
-
-    text-decoration: none;
-
-    font-weight: bold;
-
+    padding: 14px 26px;
+    background: #bd6989;
     color: white;
-
-    background: #c96f91;
-
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
     transition: 0.3s;
-
 }
 
 .btn:hover {
-
-    transform: scale(1.04);
-
-    background: #b95f82;
-
+    background: #a95375;
+    transform: translateY(-3px);
 }
 
+/* CATEGORÍAS */
+
 section {
-
-    max-width: 1100px;
-
+    max-width: 1200px;
     margin: auto;
-
-    padding: 55px 20px;
-
+    padding: 60px 22px;
 }
 
 .title {
-
     text-align: center;
-
-    font-size: 30px;
-
-    color: #b95f82;
-
-    margin-bottom: 12px;
-
+    font-size: 34px;
+    color: #bd6989;
+    margin-bottom: 15px;
 }
 
 .description {
-
     text-align: center;
-
-    color: #777;
-
-    margin-bottom: 35px;
-
-    line-height: 1.6;
-
+    color: #806e76;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: 0 auto 40px;
 }
 
-.products {
-
+.categories {
     display: grid;
-
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-
-    gap: 25px;
-
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
 }
 
-.card {
-
+.category-card {
     background: white;
-
-    border-radius: 20px;
-
+    border-radius: 24px;
     overflow: hidden;
-
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
-
-    text-align: center;
-
-    padding-bottom: 22px;
-
+    box-shadow: 0 8px 25px rgba(190, 105, 137, 0.12);
     transition: 0.3s;
-
 }
 
-.card:hover {
-
-    transform: translateY(-5px);
-
+.category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(190, 105, 137, 0.2);
 }
 
-.product-image {
-
-    height: 260px;
-
-    background: linear-gradient(135deg, #f8dce8, #fff1f6);
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
+.category-image {
+    height: 320px;
+    background: #f9e6ee;
     overflow: hidden;
-
 }
 
-.product-image img {
-
+.category-image img {
     width: 100%;
-
     height: 100%;
-
-    object-fit: contain;
-
+    object-fit: cover;
     display: block;
-
 }
 
-.card h3 {
-
-    margin: 18px 10px 8px;
-
-    color: #444;
-
+.category-content {
+    text-align: center;
+    padding: 28px 20px 35px;
 }
 
-.card p {
-
-    color: #777;
-
-    padding: 0 15px;
-
-    line-height: 1.6;
-
+.category-content h3 {
+    font-size: 26px;
+    color: #b95f82;
+    margin-bottom: 12px;
 }
 
-.price {
-
-    display: block;
-
-    margin-top: 12px;
-
-    font-size: 24px;
-
-    font-weight: bold;
-
-    color: #c96f91;
-
+.category-content p {
+    color: #78676f;
+    line-height: 1.7;
+    min-height: 50px;
 }
 
-.promo {
-
-    margin-top: 8px;
-
-    font-weight: bold;
-
-    color: #b95f82 !important;
-
-}
+/* PERSONALIZADOS */
 
 .order {
-
-    background: #fff0f5;
-
+    background: #fceaf1;
     text-align: center;
-
-    border-radius: 25px;
-
-    padding: 45px 20px;
-
+    border-radius: 30px;
+    padding: 50px 25px;
 }
 
 .order h2 {
-
     color: #b95f82;
-
-    margin-bottom: 15px;
-
+    font-size: 30px;
+    margin-bottom: 20px;
 }
 
 .order p {
-
-    line-height: 1.7;
-
-    color: #666;
-
     max-width: 700px;
-
     margin: auto;
-
+    line-height: 1.8;
+    color: #6d5a61;
 }
 
+/* REDES */
+
 .social {
-
     text-align: center;
-
-    padding: 40px 20px;
-
+    padding: 45px 20px;
 }
 
 .social p {
-
     margin-top: 15px;
-
 }
 
 .social a {
-
-    color: #c96f91;
-
+    color: #bd6989;
     text-decoration: none;
-
     font-weight: bold;
-
 }
 
+/* PIE DE PÁGINA */
+
 footer {
-
-    background: #2f2529;
-
+    background: #382a31;
     color: white;
-
     text-align: center;
-
-    padding: 30px 20px;
-
+    padding: 35px 20px;
 }
 
 footer p {
-
-    margin: 8px 0;
-
-    line-height: 1.6;
-
+    margin: 10px 0;
+    line-height: 1.7;
 }
 
-@media (max-width: 600px) {
+/* CELULARES */
+
+@media (max-width: 700px) {
 
     .logo {
-
-        font-size: 34px;
-
+        font-size: 36px;
     }
 
     header {
-
-        padding: 45px 18px;
-
+        padding: 50px 18px;
     }
 
     .title {
-
-        font-size: 27px;
-
+        font-size: 28px;
     }
 
-    .products {
-
+    .categories {
         grid-template-columns: 1fr;
-
     }
 
+    .category-image {
+        height: 260px;
+    }
+
+    .category-content h3 {
+        font-size: 23px;
+    }
 }
 
 </style>
-
 </head>
 
 <body>
+
+<!-- PORTADA -->
 
 <header>
 
     <div class="logo">🌸 KJ Petals</div>
 
-    <div class="subtitle">Detalles hechos con amor</div>
+    <div class="subtitle">
+        Detalles hechos con amor
+    </div>
 
     <p class="hero-text">
-
-        Creamos detalles especiales para sorprender a las personas
-
-        que más quieres. Regalos personalizados, arreglos florales
-
-        y mucho más.
-
+        Flores que transmiten emociones.
+        Creamos detalles únicos para celebrar,
+        sorprender y hacer florecer momentos especiales.
     </p>
 
     <a class="btn"
-
        href="https://wa.me/50767434773"
-
        target="_blank"
-
        rel="noopener noreferrer">
-
-        💬 Haz tu pedido por WhatsApp
-
+       💬 Contáctanos por WhatsApp
     </a>
 
 </header>
 
+<!-- CATEGORÍAS -->
+
 <section>
 
-    <h2 class="title">Nuestros detalles</h2>
+    <h2 class="title">
+        Descubre nuestros detalles
+    </h2>
 
     <p class="description">
-
-        Elige tu favorito o escríbenos para crear algo personalizado.
-
+        Encuentra el regalo perfecto para cada ocasión.
+        Explora nuestras colecciones y déjate inspirar.
     </p>
 
-    <div class="products">
+    <div class="categories">
 
-        <!-- PRODUCTO 1: $16.00 -->
+        <!-- ARREGLOS -->
 
-        <div class="card">
+        <div class="category-card">
 
-            <div class="product-image">
-
-                <img
-
-                    src="IMG_4928.jpeg"
-
-                    alt="Arreglo floral especial de KJ Petals"
-
-                    loading="lazy">
-
+            <div class="category-image">
+                <img src="IMG_4928.jpeg"
+                     alt="Arreglos florales">
             </div>
 
-            <h3>Arreglo Floral Especial</h3>
+            <div class="category-content">
 
-            <p>
+                <h3>💐 Arreglos</h3>
 
-                Un detalle elegante y perfecto para regalar.
+                <p>
+                    Detalles florales creados para
+                    sorprender y emocionar.
+                </p>
 
-            </p>
+                <a class="btn" href="arreglos.html">
+                    Ver colección
+                </a>
 
-            <span class="price">$16.00</span>
-
-            <a class="btn"
-
-               href="https://wa.me/50767434773?text=Hola%20KJ%20Petals%2C%20quiero%20cotizar%20el%20arreglo%20de%20%2416.00"
-
-               target="_blank"
-
-               rel="noopener noreferrer">
-
-                Pedir
-
-            </a>
+            </div>
 
         </div>
 
-        <!-- PRODUCTO 2: $10.00 -->
+        <!-- RAMOS -->
 
-        <div class="card">
+        <div class="category-card">
 
-            <div class="product-image">
-
-                <img
-
-                    src="45089f63-bdf1-4d93-89ac-dadb2b828af5.jpeg"
-
-                    alt="Arreglo floral de KJ Petals"
-
-                    loading="lazy">
-
+            <div class="category-image">
+                <img src="45089f63-bdf1-4d93-89ac-dadb2b828af5.jpeg"
+                     alt="Ramos de flores">
             </div>
 
-            <h3>Arreglo Floral</h3>
+            <div class="category-content">
 
-            <p>
+                <h3>🌹 Ramos de flores</h3>
 
-                Un detalle especial elaborado con amor para sorprender
+                <p>
+                    Ramos llenos de color, amor y
+                    momentos inolvidables.
+                </p>
 
-                a esa persona especial.
+                <a class="btn" href="ramos.html">
+                    Ver colección
+                </a>
 
-            </p>
-
-            <span class="price">$10.00</span>
-
-            <a class="btn"
-
-               href="https://wa.me/50767434773?text=Hola%20KJ%20Petals%2C%20quiero%20cotizar%20el%20arreglo%20de%20%2410.00"
-
-               target="_blank"
-
-               rel="noopener noreferrer">
-
-                Pedir
-
-            </a>
+            </div>
 
         </div>
 
-        <!-- PRODUCTO 3: $12.00 Y PROMOCIÓN DE 2 POR $20.00 -->
+        <!-- DÍA DE LA MADRE -->
 
-        <div class="card">
+        <div class="category-card">
 
-            <div class="product-image">
-
-                <img
-
-                    src="d63a3324-7c42-449f-bc07-1e053844c73d.jpeg"
-
-                    alt="Arreglo floral de KJ Petals"
-
-                    loading="lazy">
-
+            <div class="category-image">
+                <img src="d63a3324-7c42-449f-bc07-1e053844c73d.jpeg"
+                     alt="Detalles para el Día de la Madre">
             </div>
 
-            <h3>Arreglo Floral</h3>
+            <div class="category-content">
 
-            <p>
+                <h3>🌷 Día de la Madre</h3>
 
-                Un detalle especial para sorprender a esa persona
+                <p>
+                    Regalos especiales para celebrar
+                    a mamá como se merece.
+                </p>
 
-                que tanto quieres.
+                <a class="btn" href="madre.html">
+                    Ver colección
+                </a>
 
-            </p>
-
-            <span class="price">$12.00</span>
-
-            <p class="promo">¡Promoción: 2 por $20.00!</p>
-
-            <a class="btn"
-
-               href="https://wa.me/50767434773?text=Hola%20KJ%20Petals%2C%20quiero%20consultar%20por%20el%20arreglo%20de%20%2412.00%20o%20la%20promoci%C3%B3n%20de%202%20por%20%2420.00"
-
-               target="_blank"
-
-               rel="noopener noreferrer">
-
-                Pedir
-
-            </a>
+            </div>
 
         </div>
 
-        <!-- PRODUCTO 4: $3.50 -->
+        <!-- GRADUACIÓN -->
 
-        <div class="card">
+        <div class="category-card">
 
-            <div class="product-image">
-
-                <span style="font-size: 65px;" aria-hidden="true">🌸</span>
-
+            <div class="category-image">
+                <img src="IMG_4928.jpeg"
+                     alt="Arreglos florales de graduación">
             </div>
 
-            <h3>Detalle Sencillo</h3>
+            <div class="category-content">
 
-            <p>
+                <h3>🎓 Graduación</h3>
 
-                Una opción bonita y económica para sorprender.
+                <p>
+                    Celebra nuevos comienzos con
+                    flores y detalles inolvidables.
+                </p>
 
-            </p>
+                <a class="btn" href="graduacion.html">
+                    Ver colección
+                </a>
 
-            <span class="price">$3.50</span>
-
-            <a class="btn"
-
-               href="https://wa.me/50767434773?text=Hola%20KJ%20Petals%2C%20quiero%20el%20detalle%20sencillo%20de%20%243.50"
-
-               target="_blank"
-
-               rel="noopener noreferrer">
-
-                Pedir
-
-            </a>
+            </div>
 
         </div>
 
     </div>
 
 </section>
+
+<!-- PEDIDOS PERSONALIZADOS -->
 
 <section>
 
     <div class="order">
 
-        <h2>✨ ¿Quieres algo diferente?</h2>
+        <h2>✨ ¿Buscas algo personalizado?</h2>
 
         <p>
-
-            También realizamos pedidos personalizados.
-
-            Cuéntanos qué tienes en mente y nosotros nos encargamos
-
-            de crear un detalle único para ti.
-
+            Creamos detalles especiales según tus ideas.
+            Cuéntanos qué deseas regalar y te ayudaremos
+            a convertirlo en un detalle único.
         </p>
 
         <a class="btn"
-
-           href="https://wa.me/50767434773?text=Hola%20KJ%20Petals%2C%20quiero%20hacer%20un%20pedido%20personalizado"
-
+           href="https://wa.me/50767434773?text=Hola%20KJ%20Petals%2C%20quiero%20un%20pedido%20personalizado"
            target="_blank"
-
            rel="noopener noreferrer">
-
-            Cotiza tu detalle
-
+           Cotiza tu detalle
         </a>
 
     </div>
 
 </section>
 
+<!-- REDES SOCIALES -->
+
 <div class="social">
 
-    <h2 class="title">Síguenos</h2>
+    <h2 class="title">
+        Síguenos
+    </h2>
 
     <p>
-
         Instagram:
-
         <a href="https://instagram.com/KJ_Petalss"
-
            target="_blank"
-
            rel="noopener noreferrer">
-
-            @KJ_Petalss
-
+           @KJ_Petalss
         </a>
-
     </p>
 
     <p>
-
         WhatsApp:
-
         <a href="https://wa.me/50767434773"
-
            target="_blank"
-
            rel="noopener noreferrer">
-
-            6743-4773
-
+           6743-4773
         </a>
-
     </p>
 
 </div>
+
+<!-- PIE DE PÁGINA -->
 
 <footer>
 
     <p><strong>KJ Petals 🌸</strong></p>
 
     <p>
-
-        Cotiza tu detalle y nosotros lo elaboramos,
-
-        con eficacia y calidad.
-
+        Detalles que florecen,
+        momentos que perduran.
     </p>
 
-    <p>© 2026 KJ Petals. Todos los derechos reservados.</p>
+    <p>
+        © 2026 KJ Petals.
+        Todos los derechos reservados.
+    </p>
+
+</footer>
+
+</body>
+</html>
+
+
