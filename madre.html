@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -14,47 +15,48 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #fff5f7;
-    color: #555;
+    background: #fffafc;
+    color: #44353b;
 }
 
 header {
-    background: #f8dce5;
+    background: linear-gradient(135deg, #f7dce7, #fff8fb);
     text-align: center;
-    padding: 30px 15px;
+    padding: 35px 15px;
 }
 
 header h1 {
-    color: #a64d70;
+    color: #bd6989;
+    font-size: 38px;
     margin: 0;
-    font-size: 32px;
 }
 
 header p {
-    color: #805366;
+    color: #87616f;
+    font-size: 17px;
 }
 
 .volver {
     display: inline-block;
-    margin-top: 15px;
-    color: #a64d70;
+    margin-top: 12px;
+    color: #bd6989;
     text-decoration: none;
     font-weight: bold;
 }
 
-h2 {
+.titulo {
     text-align: center;
-    color: #a64d70;
-    margin: 35px 0;
+    color: #bd6989;
+    margin-top: 30px;
 }
 
 .catalogo {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 15px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 25px;
-    padding: 20px;
-    max-width: 1200px;
-    margin: auto;
 }
 
 .tarjeta {
@@ -68,44 +70,37 @@ h2 {
 
 .tarjeta img {
     width: 100%;
-    height: 250px;
-    object-fit: cover;
+    height: 350px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    padding: 10px;
+    background-color: #fffafc;
 }
 
 .tarjeta h3 {
-    color: #a64d70;
+    color: #bd6989;
+    font-size: 21px;
     margin: 15px 10px 8px;
 }
 
 .tarjeta p {
+    color: #87616f;
     padding: 0 15px;
     font-size: 14px;
 }
 
 .precio {
-    color: #a64d70;
-    font-size: 21px;
+    color: #bd6989 !important;
+    font-size: 17px !important;
     font-weight: bold;
-}
-
-.boton {
-    display: inline-block;
-    background: #d88ca8;
-    color: white;
-    text-decoration: none;
-    padding: 11px 22px;
-    border-radius: 25px;
-    margin-top: 10px;
-}
-
-.boton:hover {
-    background: #b96687;
 }
 
 footer {
     text-align: center;
     padding: 25px;
-    color: #a64d70;
+    background: #f7dce7;
+    color: #87616f;
 }
 </style>
 </head>
@@ -118,13 +113,46 @@ footer {
     <a class="volver" href="index.html">← Volver al inicio</a>
 </header>
 
-<h2>Detalles para Mamá ❤️</h2>
+<h2 class="titulo">Detalles para Mamá ❤️</h2>
 
-<div class="catalogo">
+<main class="catalogo">
 
-    <!-- Aquí agregaremos tus productos del Día de la Madre -->
+    <div class="tarjeta">
+        <img src="/madre-01.jpeg.JPG" alt="Detalle para mamá 1">
+        <h3>Detalle para Mamá 1</h3>
+        <p>Un regalo especial para demostrarle cuánto la queremos.</p>
+        <p class="precio">Precio: Próximamente</p>
+    </div>
 
-</div>
+    <div class="tarjeta">
+        <img src="/madre-02.jpeg.JPG" alt="Detalle para mamá 2">
+        <h3>Detalle para Mamá 2</h3>
+        <p>Un regalo especial para demostrarle cuánto la queremos.</p>
+        <p class="precio">Precio: Próximamente</p>
+    </div>
+
+    <div class="tarjeta">
+        <img src="/madre-03.jpeg.JPG" alt="Detalle para mamá 3">
+        <h3>Detalle para Mamá 3</h3>
+        <p>Un regalo especial para demostrarle cuánto la queremos.</p>
+        <p class="precio">Precio: Próximamente</p>
+    </div>
+
+    <div class="tarjeta">
+        <img src="/madre-04.jpeg.JPG" alt="Detalle para mamá 4">
+        <h3>Detalle para Mamá 4</h3>
+        <p>Un regalo especial para demostrarle cuánto la queremos.</p>
+        <p class="precio">Precio: Próximamente</p>
+    </div>
+
+    <div class="tarjeta">
+        <img src="/madre-05.jpeg.JPG" alt="Detalle para mamá 5">
+        <h3>Detalle para Mamá 5</h3>
+        <p>Un regalo especial para demostrarle cuánto la queremos.</p>
+        <p class="precio">Precio: Próximamente</p>
+    </div>
+
+</main>
 
 <footer>
     © 2026 KJ Petals | Hecho con amor 🌷
@@ -132,3 +160,8 @@ footer {
 
 </body>
 </html>
+
+
+
+    
+
