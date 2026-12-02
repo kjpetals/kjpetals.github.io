@@ -8,6 +8,10 @@
 <title>Ramos de flores | KJ Petals</title>
 
 <style>
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -18,7 +22,7 @@ body {
 header {
     background: linear-gradient(135deg, #f7dce7, #fff8fb);
     text-align: center;
-    padding: 30px 15px;
+    padding: 35px 15px;
 }
 
 header h1 {
@@ -34,15 +38,21 @@ header p {
 
 .volver {
     display: inline-block;
-    margin-top: 10px;
+    margin-top: 12px;
     color: #bd6989;
     text-decoration: none;
     font-weight: bold;
 }
 
+.titulo {
+    text-align: center;
+    color: #bd6989;
+    margin-top: 30px;
+}
+
 .contenedor {
     max-width: 1100px;
-    margin: 30px auto;
+    margin: 25px auto;
     padding: 15px;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -62,6 +72,7 @@ header p {
     width: 100%;
     height: 260px;
     object-fit: cover;
+    display: block;
 }
 
 .tarjeta h2 {
@@ -76,7 +87,7 @@ header p {
 
 .precio {
     font-weight: bold;
-    color: #bd6989;
+    color: #bd6989 !important;
 }
 
 footer {
@@ -92,42 +103,44 @@ footer {
 
 <header>
     <h1>KJ Petals</h1>
-    <p>Ramos de flores para momentos especiales</p>
+    <p>Detalles que florecen</p>
     <a class="volver" href="index.html">← Volver al inicio</a>
 </header>
+
+<h2 class="titulo">Nuestros Ramos de Flores</h2>
 
 <main class="contenedor">
 
     <div class="tarjeta">
-        <img src="ramo-01.jpeg" alt="Ramo de flores 1">
+        <img src="ramo-01.jpeg.JPG" alt="Ramo de flores 1">
         <h2>Ramo de flores 1</h2>
         <p>Un detalle especial para sorprender.</p>
         <p class="precio">Precio: Próximamente</p>
     </div>
 
     <div class="tarjeta">
-        <img src="ramo-02.jpeg" alt="Ramo de flores 2">
+        <img src="ramo-02.jpeg.JPG" alt="Ramo de flores 2">
         <h2>Ramo de flores 2</h2>
         <p>Un detalle especial para sorprender.</p>
         <p class="precio">Precio: Próximamente</p>
     </div>
 
     <div class="tarjeta">
-        <img src="ramo-03.jpeg" alt="Ramo de flores 3">
+        <img src="ramo-03.jpeg.JPG" alt="Ramo de flores 3">
         <h2>Ramo de flores 3</h2>
         <p>Un detalle especial para sorprender.</p>
         <p class="precio">Precio: Próximamente</p>
     </div>
 
     <div class="tarjeta">
-        <img src="ramo-04.jpeg" alt="Ramo de flores 4">
+        <img src="ramo-04.jpeg.JPG" alt="Ramo de flores 4">
         <h2>Ramo de flores 4</h2>
         <p>Un detalle especial para sorprender.</p>
         <p class="precio">Precio: Próximamente</p>
     </div>
 
     <div class="tarjeta">
-        <img src="ramo-05.jpeg" alt="Ramo de flores 5">
+        <img src="ramo-05.jpeg.JPG" alt="Ramo de flores 5">
         <h2>Ramo de flores 5</h2>
         <p>Un detalle especial para sorprender.</p>
         <p class="precio">Precio: Próximamente</p>
@@ -141,6 +154,11 @@ footer {
 
 </body>
 </html>
+
+
+
+
+    
 
 
 
