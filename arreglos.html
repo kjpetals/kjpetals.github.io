@@ -22,35 +22,41 @@ body {
 header {
     background: linear-gradient(135deg, #f7dce7, #fff8fb);
     text-align: center;
-    padding: 30px 15px;
+    padding: 35px 15px;
 }
 
 header h1 {
     color: #bd6989;
-    font-size: 38px;
+    font-size: 42px;
     margin: 0;
 }
 
 header p {
     color: #87616f;
-    font-size: 17px;
+    font-size: 19px;
     margin-top: 10px;
 }
 
 .volver {
     display: inline-block;
     margin-top: 15px;
-    padding: 11px 22px;
+    padding: 12px 25px;
     background: #bd6989;
     color: white;
     text-decoration: none;
     border-radius: 25px;
+    font-size: 15px;
+}
+
+.volver:hover {
+    background: #a95777;
 }
 
 h2 {
     text-align: center;
     color: #bd6989;
-    margin: 30px 10px;
+    font-size: 28px;
+    margin: 35px 10px 20px;
 }
 
 .contenedor {
@@ -69,6 +75,11 @@ h2 {
     box-shadow: 0 3px 12px rgba(0,0,0,0.09);
     text-align: center;
     padding-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
 }
 
 .tarjeta img {
@@ -81,18 +92,21 @@ h2 {
 .tarjeta h3 {
     color: #bd6989;
     margin: 15px 10px 8px;
+    font-size: 19px;
 }
 
 .tarjeta p {
     color: #66545b;
     padding: 0 12px;
     font-size: 14px;
+    line-height: 1.5;
 }
 
 .precio {
     color: #bd6989;
     font-size: 19px;
     font-weight: bold;
+    margin-top: 12px;
 }
 
 footer {
@@ -100,7 +114,31 @@ footer {
     text-align: center;
     padding: 20px;
     color: #87616f;
-    margin-top: 30px;
+    margin-top: 35px;
+}
+
+@media (max-width: 480px) {
+    .contenedor {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .tarjeta img {
+        height: 190px;
+    }
+
+    .tarjeta h3 {
+        font-size: 16px;
+    }
+
+    .tarjeta p {
+        font-size: 13px;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
 }
 </style>
 </head>
@@ -109,107 +147,107 @@ footer {
 
 <header>
     <h1>KJ Petals</h1>
-    <p>Arreglos florales que llenan de alegría</p>
+    <p>Detalles que florecen</p>
     <a class="volver" href="index.html">Volver al inicio</a>
 </header>
 
-<h2>Nuestros arreglos</h2>
+<h2>Nuestros arreglos florales</h2>
 
 <div class="contenedor">
 
     <div class="tarjeta">
-        <img src="arreglo-01.jpeg.JPG" alt="Arreglo floral 1">
+        <img src="arreglo-01.jpg.JPG" alt="Arreglo floral 1">
         <h3>Arreglo 1</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-02.jpeg.JPG" alt="Arreglo floral 2">
+        <img src="arreglo-02.jpg.JPG" alt="Arreglo floral 2">
         <h3>Arreglo 2</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-03.jpeg.JPG" alt="Arreglo floral 3">
+        <img src="arreglo-03.jpg.JPG" alt="Arreglo floral 3">
         <h3>Arreglo 3</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-04.jpeg.JPG" alt="Arreglo floral 4">
+        <img src="arreglo-04.jpg.JPG" alt="Arreglo floral 4">
         <h3>Arreglo 4</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-05.jpeg.JPG" alt="Arreglo floral 5">
+        <img src="arreglo-05.jpg.JPG" alt="Arreglo floral 5">
         <h3>Arreglo 5</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-06.jpeg.JPG" alt="Arreglo floral 6">
+        <img src="arreglo-06.jpg.JPG" alt="Arreglo floral 6">
         <h3>Arreglo 6</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-07.jpeg.JPG" alt="Arreglo floral 7">
+        <img src="arreglo-07.jpg.JPG" alt="Arreglo floral 7">
         <h3>Arreglo 7</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-08.jpeg.JPG" alt="Arreglo floral 8">
+        <img src="arreglo-08.jpg.JPG" alt="Arreglo floral 8">
         <h3>Arreglo 8</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-09.jpeg.JPG" alt="Arreglo floral 9">
+        <img src="arreglo-09.jpg.JPG" alt="Arreglo floral 9">
         <h3>Arreglo 9</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-10.jpeg.JPG" alt="Arreglo floral 10">
+        <img src="arreglo-10.jpg.JPG" alt="Arreglo floral 10">
         <h3>Arreglo 10</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-11.jpeg.JPG" alt="Arreglo floral 11">
+        <img src="arreglo-11.jpg.JPG" alt="Arreglo floral 11">
         <h3>Arreglo 11</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-12.jpeg.JPG" alt="Arreglo floral 12">
+        <img src="arreglo-12.jpg.JPG" alt="Arreglo floral 12">
         <h3>Arreglo 12</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-13.jpeg.JPG" alt="Arreglo floral 13">
+        <img src="arreglo-13.jpg.JPG" alt="Arreglo floral 13">
         <h3>Arreglo 13</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
     </div>
 
     <div class="tarjeta">
-        <img src="arreglo-14.jpeg.JPG" alt="Arreglo floral 14">
+        <img src="arreglo-14.jpg.JPG" alt="Arreglo floral 14">
         <h3>Arreglo 14</h3>
         <p>Un detalle especial para sorprender.</p>
         <div class="precio">Precio: Próximamente</div>
@@ -225,4 +263,5 @@ footer {
 </html>
 
 
+    
 
